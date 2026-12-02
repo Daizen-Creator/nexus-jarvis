@@ -7,6 +7,8 @@ Esfera de partículas 3D em Canvas 2D puro, HUD com progressão de Jogador (nív
 atributos, missões diárias), terminal de comandos com voz em português e cinemática de
 level up. Tudo roda no cliente — sem backend, sem chave de API, sem arquivo de áudio.
 
+> 🌐 **[Abrir a demo online](https://daizen-creator.github.io/nexus-jarvis/)** — roda direto no navegador, sem instalar e sem login. Os comandos de voz usam o microfone do navegador (melhor no Chrome).
+
 ---
 
 ## Instalação
